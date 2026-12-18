@@ -1,0 +1,15 @@
+﻿INT PATEINT emulator walkthrough
+================================
+
+Video: IntPatientWalkthrough.mp4
+Format: portrait H.264, 1080 x 2424, about 52 seconds
+
+The video shows the app’s fictional review launcher. Captions walk through patient/date details, choosing a treating specialist and viewing the supplied profile, entering estimate information and expected stays, generating the PDF, and reviewing the document.
+
+The generated PDF has four A4 pages:
+1. Hospital brochure
+2. Patient treatment estimate, including the selected date, doctor, specialty, clinical notes, tentative costs, inclusions/exclusions and stay estimates
+3. Hospital bank-details page
+4. Selected doctor profile
+
+Benefits shown: a guided form, a consistent multi-page document, locally stored generated PDFs, and options to review, save or share when ready. The demo uses fictional values (Aanya Sharma / QA-MARENGO). No PDF was shared during recording.
